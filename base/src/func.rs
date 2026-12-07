@@ -36,6 +36,6 @@ fn capture() {
 // FnMut：闭包通过可变引用使用捕获的值（&mut T）
 // FnOnce：闭包通过值使用捕获的值（T）
 
-fn fn_in() {
-
-}
+// fn fn_in() {
+//
+// }
