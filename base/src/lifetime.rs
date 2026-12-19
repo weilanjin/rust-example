@@ -29,4 +29,7 @@ fn annotations() {
     let (four, nine) = (4, 9);
     // 将两个变量借用，然后传递给函数
     print_refs(&four, &nine); // x is 4 and y is 9
+
+    let s: &'static str = "你好，世界";
+    println!("s is {}", s);
 }
